@@ -2,17 +2,17 @@
 
 rustPlatform.buildRustPackage {
   pname = "espalier";
-  version = "0.1.0";
+  version = "0.1.0-70186a0e";
   src = fetchFromGitHub {
     owner = "RogerNavelsaker";
     repo = "espalier";
-    rev = "b88895aa805a321308e5f879e6616aaee6fc0aca";
-    hash = "sha256-6TCZVcE/l3ULlvVIxV2j6Wt8mdFsDLWZqFQfZqpZ+yE=";
+    rev = "70186a0e361af2c857beaa6c5a792500e84810ab";
+    hash = "sha256-cVqSNRROs53JJFRb4xkv9aSTeGgFk6z2kxoeDry85UU=";
   };
   cargoLock = {
     lockFile = ../Cargo.lock;
     outputHashes = {
-      "rhizome-0.1.0" = "sha256-gNTuoKKe6aTv1LgkJCQzFjXNmBkoEESZ/haTCPnm4h8=";
+      "rhizome-0.1.0" = "sha256-kzYau2Y21LX2NAgb5oBKaPcPdyec9Zj6Htb6OpUW050=";
     };
   };
   nativeBuildInputs = [ installShellFiles pkg-config ];
